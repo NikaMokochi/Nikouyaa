@@ -1,12 +1,12 @@
 # Nikouyaa
-What I think?
+★ What I think? ✮⋆˙
 <img width="245" height="157" alt="picgifs-persona-3-3417811" src="https://github.com/user-attachments/assets/3ecda41f-0285-44fd-adaf-f88f08422c06" />
-uhm.. I saw my dream...
+★ uhm.. I saw my dream... ✮⋆˙
 <img width="250" height="141" alt="picgifs-final-fantasy-ix-9681171" src="https://github.com/user-attachments/assets/07cbf95b-2c44-4d70-8062-8bce77107bae" />
-I'm sorry... I know miss them...
+★ I'm sorry... I know miss them... ✮⋆˙
 <img width="200" height="120" alt="picgifs-final-fantasy-x-114103" src="https://github.com/user-attachments/assets/a250819f-0bab-4f61-9748-fbb60930e321" />
-but.. I'm not crine... I'm okay... 
+★ but.. I'm not crine... I'm okay... ✮⋆˙
 <img width="245" height="177" alt="picgifs-kingdom-hearts-birth-by-sleep-3754713" src="https://github.com/user-attachments/assets/3b580f33-2185-4c14-b3ac-83eb9fe5f1fb" />
-well... I'll saw her... Yuna?
+★ well... I'll saw her... Yuna? ✮⋆˙
 <img width="200" height="120" alt="picgifs-final-fantasy-x-4066581" src="https://github.com/user-attachments/assets/952af331-61d8-4077-af9d-b204df49ce42" />
-♡ my fan Final Fantasy X/X-2 ♡ ദ്ദി ˙ᗜ˙
+♡ my fan Final Fantasy X/X-2 ♡ ദ്ദി ˙ᗜ˙!!
