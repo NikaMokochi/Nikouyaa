@@ -1,11 +1,13 @@
 # Nikouyaa
 ★ What I think? ✮⋆˙
 
-<img width="245" height="157" alt="picgifs-persona-3-3417811" src="https://github.com/user-attachments/assets/3ecda41f-0285-44fd-adaf-f88f08422c06" />
+<img width="245" height="157" alt="picgifs-persona-3-3417811" src="https://github.com/user-attachments/assets/3ecda41f-0285-44fd-adaf-f88f08422c06" /> <img width="245" height="186" alt="picgifs-final-fantasy-x-136321" src="https://github.com/user-attachments/assets/235a5dff-80e4-499d-8573-89e43c4dd8e1" />
+
 
   ★ uhm.. I saw my dream... ✮⋆˙
 
-<img width="250" height="141" alt="picgifs-final-fantasy-ix-9681171" src="https://github.com/user-attachments/assets/07cbf95b-2c44-4d70-8062-8bce77107bae" />
+<img width="250" height="141" alt="picgifs-final-fantasy-ix-9681171" src="https://github.com/user-attachments/assets/07cbf95b-2c44-4d70-8062-8bce77107bae" /> <img width="500" height="200" alt="picgifs-final-fantasy-x-9531552" src="https://github.com/user-attachments/assets/fdb00705-e5d9-4b17-8053-ba88141f4923" />
+
 
    ★ I'm sorry... I know miss them... ✮⋆˙
 
