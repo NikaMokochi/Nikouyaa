@@ -18,7 +18,7 @@
 
 <img width="245" height="177" alt="picgifs-kingdom-hearts-birth-by-sleep-3754713" src="https://github.com/user-attachments/assets/3b580f33-2185-4c14-b3ac-83eb9fe5f1fb" />
 
-   ★ well... I'll saw her... Yuna? ✮⋆˙
+   ★ well... I'll saw them... Yuna?... Aqua?... both... ✮⋆˙
 
 <img width="200" height="120" alt="picgifs-final-fantasy-x-4066581" src="https://github.com/user-attachments/assets/952af331-61d8-4077-af9d-b204df49ce42" /> <img width="500" height="281" alt="picgifs-final-fantasy-x-9531552" src="https://github.com/user-attachments/assets/ffb93e72-793e-43ce-8d0b-5fac88820192" />
 
@@ -33,7 +33,8 @@
 
    ⋆˚࿔ ok then... u can signs ata and sp for me! ༘⋆
 
-<img width="200" height="120" alt="picgifs-final-fantasy-x-9531552" src="https://github.com/user-attachments/assets/9d0daf9b-84d5-4647-80eb-2fe60e593789" />
+<img width="200" height="120" alt="picgifs-final-fantasy-x-9531552" src="https://github.com/user-attachments/assets/9d0daf9b-84d5-4647-80eb-2fe60e593789" /> <img width="500" height="190" alt="picgifs-final-fantasy-x-9531552" src="https://github.com/user-attachments/assets/a473dfed-0720-4835-af52-38ee03e0b8cc" />
+
 
 
 ⊹ ࣪ ﹏𓊝﹏𓂁﹏⊹ ࣪ ˖ ﹏𓊝﹏𓂁﹏⊹ ﹏𓊝﹏𓂁﹏⊹  ࣪⊹
