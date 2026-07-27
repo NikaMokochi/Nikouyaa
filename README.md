@@ -26,7 +26,7 @@
 
 <img width="200" height="120" alt="picgifs-final-fantasy-x-136321" src="https://github.com/user-attachments/assets/d47f53e4-0fee-4ab3-9239-3a821fc08265" />
 
-    ⋆˚࿔ ok then... u can signs ata and sp for me! ༘⋆
+   ⋆˚࿔ ok then... u can signs ata and sp for me! ༘⋆
 
 <img width="200" height="120" alt="picgifs-final-fantasy-x-9531552" src="https://github.com/user-attachments/assets/9d0daf9b-84d5-4647-80eb-2fe60e593789" />
 
