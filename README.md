@@ -1,7 +1,7 @@
 # Nikouyaa
 
 <!--
-**NikaMokochi/Nikouyaa is a ✨ _special_ ✨ repository because is 'README.md' (this file) appears on your Github profile
+**Nikamokochi/Nikouyaa is a ✨ _special_ ✨ repository because is 'README.md' (this file) appears on your Github profile
 
 Here are some ideas to get you started:
 
