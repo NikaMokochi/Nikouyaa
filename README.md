@@ -1,4 +1,7 @@
 # Nikouyaa
+
+**Nikamokochi/Nikamokochi is a ✨ _special_ ✨ repository because is 'README.md' (this file) appears on your Github profile
+
 ★ What I think? ✮⋆˙
 
 <img width="245" height="157" alt="picgifs-persona-3-3417811" src="https://github.com/user-attachments/assets/3ecda41f-0285-44fd-adaf-f88f08422c06" /> <img width="245" height="186" alt="picgifs-final-fantasy-x-136321" src="https://github.com/user-attachments/assets/235a5dff-80e4-499d-8573-89e43c4dd8e1" />
