@@ -11,7 +11,8 @@
 
    ★ I'm sorry... I know miss them... ✮⋆˙
 
-<img width="200" height="120" alt="picgifs-final-fantasy-x-114103" src="https://github.com/user-attachments/assets/a250819f-0bab-4f61-9748-fbb60930e321" />
+<img width="200" height="120" alt="picgifs-final-fantasy-x-114103" src="https://github.com/user-attachments/assets/a250819f-0bab-4f61-9748-fbb60930e321" /> <img width="500" height="281" alt="picgifs-final-fantasy-x-136321" src="https://github.com/user-attachments/assets/6e8e57bb-55e8-4d07-8edf-220be3fc009c" />
+
 
    ★ but.. I'm not crine... I'm okay... ✮⋆˙
 
@@ -19,9 +20,10 @@
 
    ★ well... I'll saw her... Yuna? ✮⋆˙
 
-<img width="200" height="120" alt="picgifs-final-fantasy-x-4066581" src="https://github.com/user-attachments/assets/952af331-61d8-4077-af9d-b204df49ce42" />
+<img width="200" height="120" alt="picgifs-final-fantasy-x-4066581" src="https://github.com/user-attachments/assets/952af331-61d8-4077-af9d-b204df49ce42" /> <img width="500" height="281" alt="picgifs-final-fantasy-x-9531552" src="https://github.com/user-attachments/assets/ffb93e72-793e-43ce-8d0b-5fac88820192" />
 
-♡ my fan Final Fantasy X/X-2 ♡ ദ്ദി ˙ᗜ˙!!
+
+♡ my fan Final Fantasy X/X-2 and Kingdom Hearts Birth By Sleepy ♡ ദ്ദി ˙ᗜ˙!!
 
 
 . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
