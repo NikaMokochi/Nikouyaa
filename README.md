@@ -28,7 +28,8 @@
 
 . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
 
-<img width="200" height="120" alt="picgifs-final-fantasy-x-136321" src="https://github.com/user-attachments/assets/d47f53e4-0fee-4ab3-9239-3a821fc08265" />
+<img width="200" height="120" alt="picgifs-final-fantasy-x-136321" src="https://github.com/user-attachments/assets/d47f53e4-0fee-4ab3-9239-3a821fc08265" /> <img width="500" height="190" alt="picgifs-final-fantasy-x-136321" src="https://github.com/user-attachments/assets/dcdf071a-dcc8-4aed-9b42-c80de795c36e" />
+
 
    ⋆˚࿔ ok then... u can signs ata and sp for me! ༘⋆
 
